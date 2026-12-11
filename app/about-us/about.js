@@ -1,57 +1,184 @@
+/* eslint-disable @next/next/no-img-element */
 import "./about.css";
 
 export default function About() {
   return (
     <>
-      <section className="page-banner">
-        <p className="page-banner__eyebrow">About Us</p>
-        <h1 className="page-banner__title">Care starts with getting to know you</h1>
-        <p className="page-banner__sub">
-          A person’s care needs are only one part of their story.
-        </p>
-      </section>
-
-      <div className="page prose">
-        <p>
-          A person’s care needs are only one part of their story. The way they
-          like to spend their morning, the people they love and the traditions
-          they value all matter.
-        </p>
-        <p>
-          At Tairua Residential Care, our approach is to listen first and plan
-          care around the individual. We support residents to make choices,
-          maintain independence where possible and stay involved in decisions as
-          their needs change.
-        </p>
-        <p>
-          We recognise the place of family and whānau while respecting each
-          resident’s preferences, privacy and consent. Clear information and an
-          approachable team help everyone understand what is happening and raise
-          questions early.
-        </p>
-
-        <h2 className="h-serif about__h">Our next chapter</h2>
-        <p>
-          Olivet Residential Care Limited is preparing to take over management of
-          Tairua Residential Care towards the end of November 2026. The incoming
-          management’s priorities are resident wellbeing, capable clinical
-          leadership, staff support and communication with the people who use and
-          deliver our services.
-        </p>
-
-        <div className="about__message">
-          <h3 className="h-serif">A message from Jijo John</h3>
-          <p>
-            “As a New Zealand registered nurse with experience in clinical care,
-            leadership and nursing education, I value care that takes time to
-            understand the person. My focus for Tairua is to work with the care
-            team to support residents’ wellbeing, listen to families and whānau,
-            and build a service where concerns are heard and followed up. I look
-            forward to getting to know the residents, staff and wider Tairua
-            community.”
+      {/* ---- Hero ---- */}
+      <section className="about-hero">
+        <div className="about-hero__inner">
+          <p className="about-hero__eyebrow">About Us</p>
+          <h1 className="about-hero__title">Caring is what we do</h1>
+          <p className="about-hero__tagline">
+            True, heartfelt care — right here in Tairua
+          </p>
+          <p className="about-hero__lead">
+            Giving our residents the quality of care they deserve takes genuine
+            commitment — commitment that puts their wellbeing and quality of
+            life first. The care our team gives every resident is the care they
+            would give their own family, and we take that trust seriously.
           </p>
         </div>
-      </div>
+      </section>
+
+      {/* ---- Our story ---- */}
+      <section className="about-story">
+        <div className="about-story__inner">
+          <p className="about-story__eyebrow">Our Approach</p>
+          <h2 className="about-story__title">Care built around the person</h2>
+          <p>
+            A person’s care needs are only one part of their story. The way they
+            like to spend their morning, the people they love and the traditions
+            they value all matter just as much.
+          </p>
+          <p>
+            At Tairua Residential Care, our approach is to listen first and plan
+            care around the individual. We support residents to make choices,
+            keep their independence where possible and stay involved in
+            decisions as their needs change.
+          </p>
+          <p>
+            We recognise the place of family and whānau while respecting each
+            resident’s preferences, privacy and consent. Clear information and an
+            approachable team help everyone understand what is happening and
+            raise questions early.
+          </p>
+        </div>
+      </section>
+
+      {/* ---- What we provide ---- */}
+      <section className="about-care">
+        <div className="about-care__inner">
+          <p className="about-care__eyebrow">Our Care</p>
+          <h2 className="about-care__title">Specialist care, close to home</h2>
+          <p>
+            We are a residential aged care home for the Tairua and wider
+            Coromandel community, providing both rest home and hospital-level
+            care under one roof. Residents who need a little help with daily
+            living and those with higher clinical needs can be cared for in the
+            same familiar place as their needs change.
+          </p>
+          <p>
+            Our nursing and care team is committed to providing the very best in
+            day-to-day care. On-going training and skills development help keep
+            our team up with modern care practices, so residents are well looked
+            after at all times.
+          </p>
+          <p>
+            Alongside long-term care, we offer respite and short stays for those
+            who need care for a planned period, and compassionate palliative care
+            with dignity and comfort.
+          </p>
+        </div>
+      </section>
+
+      {/* ---- Stats band ---- */}
+      <section className="about-stats">
+        <div className="about-stat">
+          <span className="about-stat__num">44</span>
+          <span className="about-stat__label">Beds in our care home</span>
+        </div>
+        <div className="about-stat">
+          <span className="about-stat__num">24/7</span>
+          <span className="about-stat__label">On-site nursing care</span>
+        </div>
+        <div className="about-stat">
+          <span className="about-stat__num">Rest &amp; Hospital</span>
+          <span className="about-stat__label">Levels of care provided</span>
+        </div>
+        <div className="about-stat">
+          <span className="about-stat__num">Respite</span>
+          <span className="about-stat__label">Short stays welcome</span>
+        </div>
+      </section>
+
+      {/* ---- Gallery ---- */}
+      <section className="about-gallery" id="gallery">
+        <div className="about-gallery__head">
+          <p className="about-gallery__eyebrow">Our Home</p>
+          <h2 className="about-gallery__title">A glimpse of life in Tairua</h2>
+          <p className="about-gallery__sub">
+            Our care home and the harbour, bush and coastline that surround it.
+            Tap any photo to enlarge.
+          </p>
+        </div>
+        <div className="about-gallery__grid">
+          <a className="about-gallery__item" href="#g1">
+            <img src="/care/care-01.jpeg" alt="View over Tairua harbour from the care home" loading="lazy" />
+            <span className="about-gallery__cap">Looking out over Tairua harbour</span>
+          </a>
+          <a className="about-gallery__item" href="#g2">
+            <img src="/care/care-02.jpeg" alt="Tairua Residential Care and its grounds" loading="lazy" />
+            <span className="about-gallery__cap">Our Tairua surroundings</span>
+          </a>
+          <a className="about-gallery__item" href="#g3">
+            <img src="/care/care-03.jpeg" alt="Around Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">The care home grounds</span>
+          </a>
+          <a className="about-gallery__item" href="#g4">
+            <img src="/care/care-04.jpeg" alt="Tairua Residential Care grounds" loading="lazy" />
+            <span className="about-gallery__cap">Around our home</span>
+          </a>
+          <a className="about-gallery__item" href="#g5">
+            <img src="/care/care-05.jpeg" alt="The front of Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">The front of our home</span>
+          </a>
+          <a className="about-gallery__item" href="#g6">
+            <img src="/care/care-06.jpeg" alt="Around Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">Our care team</span>
+          </a>
+          <a className="about-gallery__item" href="#g7">
+            <img src="/care/care-07.jpeg" alt="The Tairua setting" loading="lazy" />
+            <span className="about-gallery__cap">The Tairua setting</span>
+          </a>
+          <a className="about-gallery__item" href="#g8">
+            <img src="/care/care-08.jpeg" alt="Around Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">Around our home</span>
+          </a>
+          <a className="about-gallery__item" href="#g9">
+            <img src="/care/care-09.jpeg" alt="Tairua Residential Care and surroundings" loading="lazy" />
+            <span className="about-gallery__cap">Home and surroundings</span>
+          </a>
+        </div>
+
+        {/* Pure-CSS lightbox overlays (no JS) */}
+        <a className="about-lightbox" id="g1" href="#gallery"><img src="/care/care-01.jpeg" alt="View over Tairua harbour from the care home" /></a>
+        <a className="about-lightbox" id="g2" href="#gallery"><img src="/care/care-02.jpeg" alt="Tairua Residential Care and its grounds" /></a>
+        <a className="about-lightbox" id="g3" href="#gallery"><img src="/care/care-03.jpeg" alt="Around Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g4" href="#gallery"><img src="/care/care-04.jpeg" alt="Tairua Residential Care grounds" /></a>
+        <a className="about-lightbox" id="g5" href="#gallery"><img src="/care/care-05.jpeg" alt="The front of Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g6" href="#gallery"><img src="/care/care-06.jpeg" alt="Around Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g7" href="#gallery"><img src="/care/care-07.jpeg" alt="The Tairua setting" /></a>
+        <a className="about-lightbox" id="g8" href="#gallery"><img src="/care/care-08.jpeg" alt="Around Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g9" href="#gallery"><img src="/care/care-09.jpeg" alt="Tairua Residential Care and surroundings" /></a>
+      </section>
+
+      {/* ---- Our next chapter ---- */}
+      <section className="about-next">
+        <div className="about-next__inner">
+          <p className="about-next__eyebrow">Our Next Chapter</p>
+          <h2 className="about-next__title">A new chapter with Olivet</h2>
+          <p>
+            Tairua Residential Care is managed by Olivet Residential Care
+            Limited. The management’s priorities are resident wellbeing, capable
+            clinical leadership, staff support and clear communication with the
+            people who use and deliver our services.
+          </p>
+
+          <figure className="about-message">
+            <blockquote className="about-message__quote">
+              “As a New Zealand registered nurse with experience in clinical
+              care, leadership and nursing education, I value care that takes
+              time to understand the person. My focus for Tairua is to work with
+              the care team to support residents’ wellbeing, listen to families
+              and whānau, and build a service where concerns are heard and
+              followed up. I look forward to getting to know the residents, staff
+              and wider Tairua community.”
+            </blockquote>
+            <figcaption className="about-message__by">— Jijo John</figcaption>
+          </figure>
+        </div>
+      </section>
     </>
   );
 }
