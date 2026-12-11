@@ -17,8 +17,6 @@ export default function Footer() {
           <ul className="footer__links">
             <li><a className="footer__link" href="/">Home</a></li>
             <li><a className="footer__link" href="/about-us">About Us</a></li>
-            <li><a className="footer__link" href="/our-care">Our Care</a></li>
-            <li><a className="footer__link" href="/living-here">Living Here</a></li>
             <li><a className="footer__link" href="/moving-in">Moving In</a></li>
             <li><a className="footer__link" href="/contact-us">Contact</a></li>
           </ul>

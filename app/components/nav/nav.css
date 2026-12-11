@@ -4,27 +4,9 @@
   left: 0;
   right: 0;
   z-index: 50;
-  /* Base = solid (safe fallback if scroll animations are unsupported) */
   background: #ffffff;
-  border-bottom: 1px solid #eceef0;
-  box-shadow: 0 2px 14px rgba(94, 127, 87, 0.08);
-  /* Transparent at the very top, solid after ~90px of scrolling — pure CSS */
-  animation: nav-bg linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0 90px;
-}
-
-@keyframes nav-bg {
-  from {
-    background: transparent;
-    border-bottom-color: transparent;
-    box-shadow: none;
-  }
-  to {
-    background: #ffffff;
-    border-bottom-color: #eceef0;
-    box-shadow: 0 2px 14px rgba(94, 127, 87, 0.08);
-  }
+  border-bottom: 1px solid #e7ecf2;
+  box-shadow: 0 2px 14px rgba(23, 96, 165, 0.08);
 }
 
 .nav__inner {
@@ -33,7 +15,7 @@
   padding: 0 28px;
   height: 84px;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: auto 1fr;
   align-items: center;
 }
 
@@ -45,14 +27,10 @@
   line-height: 0;
 }
 
-.nav__badge {
-  display: grid;
-  place-items: center;
-  width: 52px;
+.nav__logo-img {
+  display: block;
   height: 52px;
-  border-radius: 16px;
-  background: linear-gradient(140deg, #5e7f57 0%, #6f9566 55%, #c77b52 140%);
-  box-shadow: 0 6px 14px rgba(94, 127, 87, 0.28);
+  width: auto;
 }
 
 /* Hidden checkbox that powers the mobile menu */
@@ -64,36 +42,23 @@
   pointer-events: none;
 }
 
-/* ---- Links (center) ---- */
+/* ---- Links (right) ---- */
 .nav__menu {
-  justify-self: center;
+  justify-self: end;
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
 }
 
 .nav__link {
   position: relative;
-  padding: 10px 12px;
+  padding: 10px 14px;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
   white-space: nowrap;
   text-decoration: none;
   border-radius: 8px;
-  /* Dark by default; white while transparent at the top */
-  color: #4a5560;
-  animation: nav-link linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0 90px;
-}
-
-@keyframes nav-link {
-  from {
-    color: rgba(255, 255, 255, 0.92);
-  }
-  to {
-    color: #4a5560;
-  }
+  color: #26335a;
 }
 
 .nav__link::after {
@@ -104,52 +69,18 @@
   bottom: 4px;
   height: 2px;
   border-radius: 2px;
-  background: #c77b52;
+  background: #ef9b1e;
   transform: scaleX(0);
   transform-origin: center;
   transition: transform 0.18s ease;
 }
 
+.nav__link:hover {
+  color: #1760a5;
+}
+
 .nav__link:hover::after {
   transform: scaleX(1);
-}
-
-/* ---- Name (right) ---- */
-.nav__name {
-  justify-self: end;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  line-height: 1.1;
-  text-decoration: none;
-}
-
-.nav__name-title {
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: 0.2px;
-  white-space: nowrap;
-  color: #2e3a2a;
-  animation: nav-name linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0 90px;
-}
-
-@keyframes nav-name {
-  from {
-    color: #ffffff;
-  }
-  to {
-    color: #2e3a2a;
-  }
-}
-
-.nav__name-tagline {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: #bf7149;
 }
 
 /* ---- Mobile toggle (hamburger) ---- */
@@ -170,29 +101,13 @@
   height: 2px;
   margin: 0 auto;
   border-radius: 2px;
-  background: #5e7f57;
-  animation: nav-bar linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0 90px;
-}
-
-@keyframes nav-bar {
-  from {
-    background: #ffffff;
-  }
-  to {
-    background: #5e7f57;
-  }
+  background: #1760a5;
 }
 
 /* ---- Responsive ---- */
 @media (max-width: 1060px) {
   .nav__toggle {
     display: flex;
-  }
-
-  .nav__name-title {
-    font-size: 19px;
   }
 
   .nav__menu {
@@ -206,8 +121,8 @@
     gap: 4px;
     padding: 14px 18px 22px;
     background: #ffffff;
-    border-bottom: 1px solid #eceef0;
-    box-shadow: 0 10px 22px rgba(94, 127, 87, 0.12);
+    border-bottom: 1px solid #e7ecf2;
+    box-shadow: 0 10px 22px rgba(23, 96, 165, 0.12);
     transform: translateY(-8px);
     opacity: 0;
     pointer-events: none;
@@ -221,17 +136,15 @@
     pointer-events: auto;
   }
 
-  /* Dropdown links are always on white */
   .nav__menu .nav__link {
     padding: 14px 16px;
     font-size: 18px;
-    color: #4a5560;
-    animation: none;
+    color: #26335a;
   }
 
   .nav__menu .nav__link:hover {
-    color: #5e7f57;
-    background: #e9efe1;
+    color: #1760a5;
+    background: #eef4fb;
   }
 
   .nav__menu .nav__link::after {

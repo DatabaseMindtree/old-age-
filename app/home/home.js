@@ -10,38 +10,21 @@ export default function Home() {
           <div className="hero__slide hero__slide--1">
             <img className="hero__img" src="/img/old-4.jpeg" alt="Residents and staff together at Tairua Residential Care" />
             <div className="hero__overlay" />
-            <div className="hero__caption">
-              <h1 className="hero__title">Rest Home and Hospital Care in Tairua</h1>
-              <p className="hero__text">
-                A welcoming place to live, with support shaped around you.
-              </p>
-              <a className="hero__cta" href="/contact-us">Arrange a Visit</a>
-            </div>
           </div>
-
           <div className="hero__slide hero__slide--2">
             <img className="hero__img" src="/img/old-3.webp" alt="A resident enjoying company at the home" />
             <div className="hero__overlay" />
-            <div className="hero__caption">
-              <h1 className="hero__title">Care Shaped Around the Person</h1>
-              <p className="hero__text">
-                Dignity, practical support and involvement in everyday decisions.
-              </p>
-              <a className="hero__cta" href="/contact-us">Talk to Us About Care</a>
-            </div>
           </div>
-
           <div className="hero__slide hero__slide--3">
             <img className="hero__img" src="/img/old-1.jpg" alt="Caring support at the home" />
             <div className="hero__overlay" />
-            <div className="hero__caption">
-              <h1 className="hero__title">A 44-Bed Home on the Coromandel</h1>
-              <p className="hero__text">
-                Rest home and hospital-level care in the heart of Tairua.
-              </p>
-              <a className="hero__cta" href="/contact-us">Arrange a Visit</a>
-            </div>
           </div>
+        </div>
+
+        <div className="hero__caption">
+          <h1 className="hero__title">Tairua Residential Care</h1>
+          <p className="hero__tagline">A place you can call home</p>
+          <a className="hero__cta" href="/contact-us">Arrange a Visit</a>
         </div>
 
         <div className="hero__dots" aria-hidden="true">
@@ -51,28 +34,63 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---- Welcome intro ---- */}
-      <section className="section section--intro">
-        <p className="eyebrow">Welcome to Tairua Residential Care</p>
-        <h2 className="section__title">A welcoming place to live</h2>
-        <div className="section__paras">
+      {/* ---- Our Services intro (heading left, text right) ---- */}
+      <section className="intro">
+        <div className="intro__left">
+          <h2 className="intro__title">Our Care</h2>
+          <a className="btn-pill" href="/contact-us">Enquire About Care</a>
+        </div>
+        <div className="intro__right">
           <p>
-            Choosing residential care is a personal decision. You want to
-            understand the care available, meet the people involved and feel
-            comfortable asking questions.
+            Welcome to Tairua Residential Care, a 44-bed home in Tairua on the
+            Coromandel Peninsula, where we are dedicated to providing rest home
+            and hospital-level care in a warm and welcoming environment. Our team
+            is here around the clock to support the well-being and comfort of
+            every resident. We believe good care begins with knowing the person —
+            their routines, preferences and the people who matter to them — so
+            each resident feels valued, respected and genuinely at home.
           </p>
-          <p>
-            Tairua Residential Care is a 44-bed home in Tairua on the Coromandel
-            Peninsula, offering rest home and hospital-level care. We believe
-            good care begins with knowing the person: their routines,
-            preferences, background and the people who matter to them.
-          </p>
-          <p>
-            Our approach centres on dignity, practical support and involving
-            residents in decisions about their care. Whether you are exploring
-            options for yourself or someone close to you, we welcome a
-            conversation.
-          </p>
+        </div>
+      </section>
+
+      {/* ---- Services cards ---- */}
+      <section className="services">
+        <div className="services__grid">
+          <article className="svc-card">
+            <span className="svc-card__icon" aria-hidden="true">🏡</span>
+            <h3 className="svc-card__title">Rest Home Care</h3>
+            <p className="svc-card__text">
+              Everyday support with the comforts of home, so residents keep their
+              routines and independence while help is always close at hand.
+            </p>
+          </article>
+          <article className="svc-card">
+            <span className="svc-card__icon" aria-hidden="true">🩺</span>
+            <h3 className="svc-card__title">Hospital-Level Care</h3>
+            <p className="svc-card__text">
+              A higher level of nursing care for those with greater health needs,
+              delivered with dignity in familiar surroundings.
+            </p>
+          </article>
+          <article className="svc-card">
+            <span className="svc-card__icon" aria-hidden="true">🤝</span>
+            <h3 className="svc-card__title">Respite &amp; Short Stays</h3>
+            <p className="svc-card__text">
+              Planned short-term stays that give family carers a break while
+              residents enjoy good company and attentive support.
+            </p>
+          </article>
+          <article className="svc-card">
+            <span className="svc-card__icon" aria-hidden="true">🌿</span>
+            <h3 className="svc-card__title">Palliative Care</h3>
+            <p className="svc-card__text">
+              Compassionate, comfort-focused care that honours each person and
+              supports their family through every stage.
+            </p>
+          </article>
+        </div>
+        <div className="services__cta">
+          <a className="btn-pill" href="/contact-us">Enquire Now</a>
         </div>
       </section>
 
@@ -83,12 +101,12 @@ export default function Home() {
           <span className="stat__label">Beds</span>
         </div>
         <div className="stat">
-          <span className="stat__value">Rest Home</span>
-          <span className="stat__label">Everyday Care</span>
+          <span className="stat__value">24/7</span>
+          <span className="stat__label">Nursing Support</span>
         </div>
         <div className="stat">
-          <span className="stat__value">Hospital</span>
-          <span className="stat__label">Level Care</span>
+          <span className="stat__value">Rest &amp; Hospital</span>
+          <span className="stat__label">Levels of Care</span>
         </div>
         <div className="stat">
           <span className="stat__value">Tairua</span>
@@ -96,31 +114,125 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---- A new chapter with Olivet ---- */}
-      <section className="section">
-        <p className="eyebrow">Our Next Chapter</p>
-        <h2 className="section__title">A new chapter with Olivet</h2>
-        <div className="section__paras">
+      {/* ---- Feature: medical support (image left, text right) ---- */}
+      <section className="feature">
+        <div className="feature__media">
+          <img src="/img/old-2.jpg" alt="Attentive medical care for a resident" />
+        </div>
+        <div className="feature__body">
+          <h2 className="feature__title">Everyday Medical Support</h2>
           <p>
-            Tairua Residential Care is preparing for a planned management
-            transition to Olivet Residential Care Limited towards the end of
-            November 2026. Our focus for this next chapter is care that respects
-            each resident, clear communication with families and whānau, and
-            support for the people delivering care. We will share further details
-            as arrangements are finalised.
+            Residents receive attentive medical care and personalised attention
+            in the calm, familiar comfort of their own home. Registered nurses
+            are on duty around the clock, concerns are addressed promptly, and
+            regular doctor visits mean health needs are not just met but cared
+            for thoughtfully. Our approach looks after physical well-being while
+            keeping each person&rsquo;s emotional comfort at the centre.
           </p>
+          <a className="link-arrow" href="/contact-us">Learn More</a>
         </div>
       </section>
 
-      {/* ---- Come and meet us ---- */}
-      <section className="cta-band">
-        <h2 className="cta-band__title">Come and meet us</h2>
-        <p className="cta-band__text">
-          A visit gives you time to ask questions, talk about your needs and get
-          a feel for the home. Contact us to arrange a suitable time.
+      {/* ---- Life &amp; activities ---- */}
+      <section className="activities">
+        <h2 className="activities__heading">Life at Tairua</h2>
+        <p className="activities__lead">
+          Days are shaped around companionship and the things residents enjoy —
+          gentle exercise, shared meals, and time spent together.
         </p>
-        <p className="cta-band__address">7 Tui Terrace, Tairua 3508</p>
-        <a className="cta-band__btn" href="/contact-us">Arrange a Visit</a>
+        <div className="activities__grid">
+          <article className="act-card">
+            <div className="act-card__media">
+              <img src="/img/old-1.jpg" alt="Residents enjoying recreational activities" />
+            </div>
+            <div className="act-card__body">
+              <h3 className="act-card__title">Recreational Activities</h3>
+              <p>
+                Gentle exercises, arts and crafts, board games, music and shared
+                outings bring people together and lift the spirit through the day.
+              </p>
+            </div>
+          </article>
+          <article className="act-card">
+            <div className="act-card__media">
+              <img src="/img/old-3.webp" alt="A resident supported with movement and wellbeing" />
+            </div>
+            <div className="act-card__body">
+              <h3 className="act-card__title">Movement &amp; Wellbeing</h3>
+              <p>
+                Support with mobility, strength and balance helps residents stay
+                as active and independent as they comfortably can.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      {/* ---- Meals on Wheels (community service) ---- */}
+      <section className="meals">
+        <div className="meals__inner">
+          <div className="meals__body">
+            <p className="meals__eyebrow">In-Home Support</p>
+            <h2 className="meals__title">Meals on Wheels</h2>
+            <p className="meals__tagline">Caring for our community, one meal at a time</p>
+            <p className="meals__text">
+              At Tairua Residential Care, we understand how important a nourishing
+              meal is to your health, wellbeing and independence. Our Meals on
+              Wheels service supports people living at home by providing meals
+              delivered to their door.
+            </p>
+            <p className="meals__subhead">This service may be helpful for:</p>
+            <ul className="meals__list">
+              <li>Older people living independently at home</li>
+              <li>People recovering from an illness or hospital stay</li>
+              <li>People who find it difficult to prepare meals because of a health condition or disability</li>
+              <li>Families and whānau looking for additional support for a loved one</li>
+            </ul>
+            <p className="meals__text">
+              Our team can talk with you about meal options, dietary needs,
+              delivery availability, costs and whether a referral is needed.
+            </p>
+          </div>
+
+          <aside className="meals__card">
+            <h3 className="meals__card-title">To find out more</h3>
+            <ul className="meals__contact">
+              <li>
+                <span className="meals__ic" aria-hidden="true">📞</span>
+                <a href="tel:078648720">07 864 8720</a>
+              </li>
+              <li>
+                <span className="meals__ic" aria-hidden="true">📧</span>
+                <a href="mailto:care@tairuaresidentialcare.co.nz">care@tairuaresidentialcare.co.nz</a>
+              </li>
+              <li>
+                <span className="meals__ic" aria-hidden="true">📍</span>
+                <span>7 Tui Terrace, Tairua 3508</span>
+              </li>
+            </ul>
+            <a className="btn-pill" href="/contact-us">Contact Us</a>
+            <p className="meals__managed">
+              Tairua Residential Care is managed by Olivet Residential Care
+              Limited.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      {/* ---- A new chapter with Olivet ---- */}
+      <section className="note">
+        <div className="note__inner">
+          <p className="note__eyebrow">Our Next Chapter</p>
+          <h2 className="note__title">A new chapter with Olivet</h2>
+          <p className="note__text">
+            Tairua Residential Care is preparing for a planned management
+            transition to Olivet Residential Care Limited towards the end of
+            November 2026. Our focus is care that respects each resident, clear
+            communication with families and whānau, and support for the people
+            delivering care. We will share further details as arrangements are
+            finalised.
+          </p>
+        </div>
       </section>
     </>
   );
