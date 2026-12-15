@@ -8,15 +8,15 @@ export default function Home() {
       <section className="hero" aria-label="Featured">
         <div className="hero__slides">
           <div className="hero__slide hero__slide--1">
-            <img className="hero__img" src="/img/old-4.jpeg" alt="Residents and staff together at Tairua Residential Care" />
+            <img className="hero__img" src="/ban/banner-01.jpeg" alt="An older couple enjoying an active day outdoors together" />
             <div className="hero__overlay" />
           </div>
           <div className="hero__slide hero__slide--2">
-            <img className="hero__img" src="/img/old-3.webp" alt="A resident enjoying company at the home" />
+            <img className="hero__img" src="/ban/banner-02.jpeg" alt="A Tairua carer sharing a warm moment with a resident" />
             <div className="hero__overlay" />
           </div>
           <div className="hero__slide hero__slide--3">
-            <img className="hero__img" src="/img/old-1.jpg" alt="Caring support at the home" />
+            <img className="hero__img" src="/ban/banner-03.jpeg" alt="A nurse supporting a smiling resident at Tairua Residential Care" />
             <div className="hero__overlay" />
           </div>
         </div>

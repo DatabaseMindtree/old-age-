@@ -153,6 +153,43 @@ export default function About() {
         <a className="about-lightbox" id="g9" href="#gallery"><img src="/care/care-09.jpeg" alt="Tairua Residential Care and surroundings" /></a>
       </section>
 
+      {/* ---- Facilities, access & daily life ---- */}
+      <section className="about-facilities">
+        <div className="about-facilities__head">
+          <p className="about-facilities__eyebrow">Facilities &amp; Daily Life</p>
+          <h2 className="about-facilities__title">Our setting, access and everyday life</h2>
+        </div>
+        <div className="about-facilities__grid">
+          <article className="about-fac">
+            <span className="about-fac__icon" aria-hidden="true">📍</span>
+            <h3 className="about-fac__title">The setting &amp; access</h3>
+            <p className="about-fac__text">
+              Single-level buildings close to central Tairua and the waterfront
+              and harbour. The home has a wheelchair-accessible entrance, on-site
+              parking and accessible restrooms.
+            </p>
+          </article>
+          <article className="about-fac">
+            <span className="about-fac__icon" aria-hidden="true">✅</span>
+            <h3 className="about-fac__title">Care &amp; certification</h3>
+            <p className="about-fac__text">
+              We provide rest home care and geriatric hospital-level (medical)
+              care. Our current certification runs for 36 months, through 8 June
+              2028.
+            </p>
+          </article>
+          <article className="about-fac">
+            <span className="about-fac__icon" aria-hidden="true">🎉</span>
+            <h3 className="about-fac__title">Daily life &amp; activities</h3>
+            <p className="about-fac__text">
+              Residents enjoy a full social calendar — happy hour, sing-a-longs,
+              indoor bowls, petanque, board games and craft, plus regular outings
+              and a much-loved resident cat.
+            </p>
+          </article>
+        </div>
+      </section>
+
       {/* ---- Our next chapter ---- */}
       <section className="about-next">
         <div className="about-next__inner">

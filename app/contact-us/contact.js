@@ -54,50 +54,29 @@ export default function Contact() {
           <div className="contact__map" role="img" aria-label="Map placeholder">
             Map placeholder — embed your location here later
           </div>
+
+          <div className="contact__more">
+            <span className="contact__more-label">More information</span>
+            <p className="contact__more-text">
+              You can also find our contact, location and availability details
+              through the Tairua Information Centre and on Eldernet’s aged-care
+              listings.
+            </p>
+          </div>
         </div>
 
-        {/* Enquiry form (placeholder, not wired up yet) */}
-        <div className="contact__form-wrap">
-          <h2 className="h-serif contact__h">Make an enquiry</h2>
-          <form className="contact__form">
-            <label className="contact__field">
-              <span>Name</span>
-              <input type="text" name="name" placeholder="Your name" />
-            </label>
-            <label className="contact__field">
-              <span>Email</span>
-              <input type="email" name="email" placeholder="you@example.com" />
-            </label>
-            <label className="contact__field">
-              <span>Telephone</span>
-              <input type="tel" name="telephone" placeholder="Your phone number" />
-            </label>
-            <label className="contact__field">
-              <span>Preferred contact method</span>
-              <select name="preferred" defaultValue="">
-                <option value="" disabled>
-                  Choose one
-                </option>
-                <option value="phone">Phone</option>
-                <option value="email">Email</option>
-              </select>
-            </label>
-            <label className="contact__field">
-              <span>What would you like to discuss</span>
-              <textarea
-                name="message"
-                rows={4}
-                placeholder="A short summary of your enquiry"
-              />
-            </label>
-            <button type="submit" className="contact__submit">
-              Make an Enquiry
-            </button>
-            <p className="contact__hint">
-              Please include general enquiry details only. We can explain how to
-              share detailed care information when we speak with you.
-            </p>
-          </form>
+        {/* Enquiry form — embedded Zoho form */}
+        <div className="contact__embed">
+          <iframe
+            className="contact__zoho"
+            title="Make an enquiry"
+            src="https://forms.zohopublic.in/mindtreenursingsolutions/form/Makeanenquiry/formperma/PVUeBKHbrSY4FcTvyNeAz0Y5i8PvlA7HKFC5AtxLAp8"
+            loading="lazy"
+          />
+          <p className="contact__hint">
+            Please include general enquiry details only. We can explain how to
+            share detailed care information when we speak with you.
+          </p>
         </div>
       </div>
 

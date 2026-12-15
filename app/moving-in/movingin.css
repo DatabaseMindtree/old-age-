@@ -24,7 +24,8 @@
   width: 46px;
   height: 46px;
   border-radius: 999px;
-  background: linear-gradient(140deg, #5e7f57, #6f9566);
+  /* Logo teal → deep green */
+  background: linear-gradient(140deg, #1b6f64, #124039);
   color: #ffffff;
   font-size: 20px;
   font-weight: 700;

@@ -66,6 +66,31 @@
   padding: 0 20px;
 }
 
+.contact__more {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #eef4fb;
+  border-left: 4px solid #1760a5;
+}
+
+.contact__more-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1760a5;
+}
+
+.contact__more-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #45505a;
+}
+
 /* Form column */
 .contact__form-wrap {
   background: #ffffff;
@@ -73,6 +98,21 @@
   border-radius: 18px;
   padding: 32px;
   box-shadow: 0 12px 30px rgba(94, 127, 87, 0.07);
+}
+
+/* Embedded Zoho enquiry form */
+.contact__embed {
+  width: 100%;
+}
+
+.contact__zoho {
+  display: block;
+  width: 100%;
+  min-height: 720px;
+  border: 0;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(18, 64, 57, 0.08);
 }
 
 .contact__form {
