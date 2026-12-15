@@ -1,9 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import "./home.css";
 
-export default function Home() {
+export default function Page() {
   return (
-    <>
+    <main>
       {/* ---- Hero slideshow (auto-rotating, pure CSS) ---- */}
       <section className="hero" aria-label="Featured">
         <div className="hero__slides">
@@ -234,6 +234,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-    </>
+    </main>
   );
 }
