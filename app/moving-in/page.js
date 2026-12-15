@@ -7,7 +7,7 @@ export const metadata = {
 export default function Page() {
   return (
     <>
-      <section className="page-banner">
+      <section className="page-banner page-banner--moving">
         <p className="page-banner__eyebrow">Moving In</p>
         <h1 className="page-banner__title">Start with a conversation</h1>
         <p className="page-banner__sub">

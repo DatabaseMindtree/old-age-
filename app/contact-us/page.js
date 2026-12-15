@@ -7,7 +7,7 @@ export const metadata = {
 export default function Page() {
   return (
     <>
-      <section className="page-banner">
+      <section className="page-banner page-banner--contact">
         <p className="page-banner__eyebrow">Contact</p>
         <h1 className="page-banner__title">Let us help you explore your next step</h1>
         <p className="page-banner__sub">
@@ -55,9 +55,21 @@ export default function Page() {
             </li>
           </ul>
 
-          <div className="contact__map" role="img" aria-label="Map placeholder">
-            Map placeholder — embed your location here later
-          </div>
+          <iframe
+            className="contact__map"
+            title="Tairua Residential Care location — 7 Tui Terrace, Tairua 3508"
+            src="https://www.google.com/maps?q=7%20Tui%20Terrace%2C%20Tairua%203508%2C%20New%20Zealand&output=embed"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+          <a
+            className="contact__map-link"
+            href="https://maps.app.goo.gl/8XxPCsW2USY8of59A"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Google Maps ↗
+          </a>
 
           <div className="contact__more">
             <span className="contact__more-label">More information</span>

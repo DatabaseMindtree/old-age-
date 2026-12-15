@@ -16,12 +16,6 @@ export default function Page() {
           <p className="about-hero__tagline">
             True, heartfelt care — right here in Tairua
           </p>
-          <p className="about-hero__lead">
-            Giving our residents the quality of care they deserve takes genuine
-            commitment — commitment that puts their wellbeing and quality of
-            life first. The care our team gives every resident is the care they
-            would give their own family, and we take that trust seriously.
-          </p>
         </div>
       </section>
 
@@ -30,6 +24,12 @@ export default function Page() {
         <div className="about-story__inner">
           <p className="about-story__eyebrow">Our Approach</p>
           <h2 className="about-story__title">Care built around the person</h2>
+          <p className="about-story__lead">
+            Giving our residents the quality of care they deserve takes genuine
+            commitment — commitment that puts their wellbeing and quality of life
+            first. The care our team gives every resident is the care they would
+            give their own family, and we take that trust seriously.
+          </p>
           <p>
             A person’s care needs are only one part of their story. The way they
             like to spend their morning, the people they love and the traditions
@@ -198,12 +198,12 @@ export default function Page() {
       <section className="about-next">
         <div className="about-next__inner">
           <p className="about-next__eyebrow">Our Next Chapter</p>
-          <h2 className="about-next__title">A new chapter with Olivet</h2>
+          <h2 className="about-next__title">A new chapter for Tairua</h2>
           <p>
-            Tairua Residential Care is managed by Olivet Residential Care
-            Limited. The management’s priorities are resident wellbeing, capable
-            clinical leadership, staff support and clear communication with the
-            people who use and deliver our services.
+            Tairua Residential Care is managed by a new management team. The
+            management’s priorities are resident wellbeing, capable clinical
+            leadership, staff support and clear communication with the people who
+            use and deliver our services.
           </p>
 
           <figure className="about-message">

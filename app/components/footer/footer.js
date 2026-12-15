@@ -39,7 +39,7 @@ export default function Footer() {
       <div className="footer__bar">
         <span>© 2026 Tairua Residential Care. All rights reserved.</span>
         <span>
-          Managed by Olivet Residential Care Limited.
+          Under new management.
         </span>
       </div>
     </footer>
