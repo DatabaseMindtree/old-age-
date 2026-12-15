@@ -18,7 +18,7 @@ export default function Nav() {
           <a className="nav__link" href="/">Home</a>
           <a className="nav__link" href="/about-us">About Us</a>
           <a className="nav__link" href="/moving-in">Moving In</a>
-          <a className="nav__link" href="/contact-us">Contact</a>
+          <a className="nav__link" href="/contact-us">Get in Touch</a>
         </nav>
 
         {/* Hamburger label toggles the checkbox */}

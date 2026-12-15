@@ -116,7 +116,7 @@
 }
 
 .hero__title {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(34px, 5.4vw, 62px);
   font-weight: 700;
   line-height: 1.08;
@@ -127,7 +127,7 @@
 
 .hero__tagline {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-style: italic;
   font-size: clamp(20px, 2.6vw, 30px);
   font-weight: 600;
@@ -197,7 +197,7 @@
 
 .intro__title {
   margin: 0 0 24px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(30px, 3.6vw, 44px);
   font-weight: 600;
   color: #26335a;
@@ -284,7 +284,7 @@
   gap: 6px;
 }
 .stat__value {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(26px, 3.4vw, 42px);
   font-weight: 700;
 }
@@ -317,7 +317,7 @@
 
 .feature__title {
   margin: 0 0 18px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(26px, 3.2vw, 38px);
   font-weight: 600;
   color: #26335a;
@@ -340,7 +340,7 @@
   margin: 0 auto 14px;
   max-width: 1100px;
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(28px, 3.6vw, 42px);
   font-weight: 600;
   color: #26335a;
@@ -422,7 +422,7 @@
 
 .meals__title {
   margin: 0 0 8px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(28px, 3.6vw, 42px);
   font-weight: 600;
   color: #26335a;
@@ -430,7 +430,7 @@
 
 .meals__tagline {
   margin: 0 0 22px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-style: italic;
   font-size: clamp(18px, 2.2vw, 24px);
   color: #1760a5;
@@ -495,7 +495,7 @@
 
 .meals__card-title {
   margin: 0 0 20px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: 24px;
   font-weight: 600;
 }
@@ -561,7 +561,7 @@
   }
 }
 
-/* ---------- Olivet note ---------- */
+/* ---------- New-chapter note ---------- */
 .note {
   background: #26335a;
   color: #e7edf7;
@@ -582,7 +582,7 @@
 }
 .note__title {
   margin: 0 0 18px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-brand);
   font-size: clamp(26px, 3.2vw, 36px);
   font-weight: 600;
   color: #ffffff;
@@ -624,5 +624,147 @@
   }
   .activities__grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ============ Christmas pop-up (pure HTML + CSS) ============ */
+/* Hidden toggle: unchecked = popup shown on load; close labels check it. */
+.xmas-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.xmas-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  animation: xmasFade 0.3s ease both;
+}
+
+/* Clicking the dimmed backdrop closes the popup */
+.xmas-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 48, 44, 0.62);
+  backdrop-filter: blur(2px);
+  cursor: pointer;
+}
+
+.xmas-modal {
+  position: relative;
+  z-index: 1;
+  width: min(420px, 100%);
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(14, 48, 44, 0.4);
+  animation: xmasPop 0.4s cubic-bezier(0.17, 0.84, 0.44, 1.12) both;
+}
+
+.xmas-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  color: #124039;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.xmas-close:hover {
+  background: #ffffff;
+  transform: scale(1.08);
+}
+
+.xmas-modal__body {
+  padding: 44px 30px 32px;
+  text-align: center;
+}
+
+.xmas-modal__title {
+  margin: 0 0 12px;
+  font-size: clamp(22px, 5vw, 27px);
+  font-weight: 800;
+  color: #124039;
+}
+
+.xmas-modal__text {
+  margin: 0 0 20px;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #45505a;
+}
+
+.xmas-modal__cta {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: #c0392b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.xmas-modal__cta:hover {
+  background: #a82f23;
+  transform: translateY(-2px);
+}
+
+/* Closed state: hide everything */
+.xmas-toggle:checked ~ .xmas-overlay {
+  display: none;
+}
+
+@keyframes xmasFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes xmasPop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes xmasBob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-overlay,
+  .xmas-modal,
+  .xmas-modal__emoji {
+    animation: none;
   }
 }

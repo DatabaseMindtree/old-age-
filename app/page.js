@@ -1,9 +1,36 @@
 /* eslint-disable @next/next/no-img-element */
 import "./home.css";
 
-export default function Home() {
+export default function Page() {
   return (
-    <>
+    <main>
+      {/* ---- Christmas pop-up (shows once, on a visitor's first home visit) ---- */}
+      {/* Default checked = hidden; the inline script below reveals it only on the first visit. */}
+      <input type="checkbox" id="xmas-popup" className="xmas-toggle" defaultChecked />
+      <script
+        dangerouslySetInnerHTML={{
+          __html:
+            "(function(){try{var k='tairua_xmas_popup_2026';if(!localStorage.getItem(k)){localStorage.setItem(k,'1');var c=document.getElementById('xmas-popup');if(c){c.checked=false;}}}catch(e){}})();",
+        }}
+      />
+      <div className="xmas-overlay">
+        <label htmlFor="xmas-popup" className="xmas-backdrop" aria-label="Close" />
+        <div className="xmas-modal" role="dialog" aria-label="Season's greetings from Tairua Residential Care">
+          <label htmlFor="xmas-popup" className="xmas-close" aria-label="Close">
+            ×
+          </label>
+          <div className="xmas-modal__body">
+            <h2 className="xmas-modal__title">Merry Christmas from Tairua</h2>
+            <p className="xmas-modal__text">
+              Wishing you and your family a safe and happy Christmas.
+            </p>
+            <a className="xmas-modal__cta" href="/contact-us">
+              Arrange a Visit
+            </a>
+          </div>
+        </div>
+      </div>
+
       {/* ---- Hero slideshow (auto-rotating, pure CSS) ---- */}
       <section className="hero" aria-label="Featured">
         <div className="hero__slides">
@@ -43,8 +70,9 @@ export default function Home() {
         <div className="intro__right">
           <p>
             Welcome to Tairua Residential Care, a 44-bed home in Tairua on the
-            Coromandel Peninsula, where we are dedicated to providing rest home
-            and hospital-level care in a warm and welcoming environment. Our team
+            Coromandel Peninsula — including 32 rest home care beds — where we are
+            dedicated to providing rest home and hospital-level care in a warm and
+            welcoming environment. Our team
             is here around the clock to support the well-being and comfort of
             every resident. We believe good care begins with knowing the person —
             their routines, preferences and the people who matter to them — so
@@ -117,7 +145,7 @@ export default function Home() {
       {/* ---- Feature: medical support (image left, text right) ---- */}
       <section className="feature">
         <div className="feature__media">
-          <img src="/img/old-2.jpg" alt="Attentive medical care for a resident" />
+          <img src="/ban/in-img01.jpeg" alt="Attentive medical care for a resident" />
         </div>
         <div className="feature__body">
           <h2 className="feature__title">Everyday Medical Support</h2>
@@ -143,7 +171,7 @@ export default function Home() {
         <div className="activities__grid">
           <article className="act-card">
             <div className="act-card__media">
-              <img src="/img/old-1.jpg" alt="Residents enjoying recreational activities" />
+              <img src="/ban/getin.jpeg" alt="Residents enjoying recreational activities" />
             </div>
             <div className="act-card__body">
               <h3 className="act-card__title">Recreational Activities</h3>
@@ -155,7 +183,7 @@ export default function Home() {
           </article>
           <article className="act-card">
             <div className="act-card__media">
-              <img src="/img/old-3.webp" alt="A resident supported with movement and wellbeing" />
+              <img src="/ban/in-img02.jpeg" alt="A resident supported with movement and wellbeing" />
             </div>
             <div className="act-card__body">
               <h3 className="act-card__title">Movement &amp; Wellbeing</h3>
@@ -212,28 +240,24 @@ export default function Home() {
             </ul>
             <a className="btn-pill" href="/contact-us">Contact Us</a>
             <p className="meals__managed">
-              Tairua Residential Care is managed by Olivet Residential Care
-              Limited.
+              Tairua Residential Care is managed by a new management team.
             </p>
           </aside>
         </div>
       </section>
 
-      {/* ---- A new chapter with Olivet ---- */}
+      {/* ---- A new chapter ---- */}
       <section className="note">
         <div className="note__inner">
           <p className="note__eyebrow">Our Next Chapter</p>
-          <h2 className="note__title">A new chapter with Olivet</h2>
+          <h2 className="note__title">A new chapter for Tairua</h2>
           <p className="note__text">
-            Tairua Residential Care is preparing for a planned management
-            transition to Olivet Residential Care Limited towards the end of
-            November 2026. Our focus is care that respects each resident, clear
-            communication with families and whānau, and support for the people
-            delivering care. We will share further details as arrangements are
-            finalised.
+            Tairua Residential Care is now managed by a new management team. Our
+            focus is care that respects each resident, clear communication with
+            families and whānau, and support for the people delivering care.
           </p>
         </div>
       </section>
-    </>
+    </main>
   );
 }

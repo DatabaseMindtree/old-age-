@@ -1,3 +1,54 @@
+/* ---- Moving In banner with a slow-moving background image ---- */
+.page-banner--moving {
+  position: relative;
+  overflow: hidden;
+  background: #124039;
+}
+
+.page-banner--moving::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/ban/moving.jpeg") center / cover no-repeat;
+  transform: scale(1);
+  animation: bannerZoom 20s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+/* Teal overlay keeps the white heading readable over the photo */
+.page-banner--moving::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(27, 111, 100, 0.78) 0%,
+    rgba(18, 64, 57, 0.8) 55%,
+    rgba(14, 48, 44, 0.86) 100%
+  );
+  z-index: 1;
+}
+
+.page-banner--moving > * {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes bannerZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-banner--moving::before {
+    animation: none;
+  }
+}
+
 .steps {
   list-style: none;
   margin: 0;
