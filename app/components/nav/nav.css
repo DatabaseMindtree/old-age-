@@ -6,7 +6,7 @@
   z-index: 50;
   background: #ffffff;
   border-bottom: 1px solid #e7ecf2;
-  box-shadow: 0 2px 14px rgba(23, 96, 165, 0.08);
+  box-shadow: 0 2px 14px rgba(26, 129, 128, 0.08);
 }
 
 .nav__inner {
@@ -58,7 +58,7 @@
   white-space: nowrap;
   text-decoration: none;
   border-radius: 8px;
-  color: #26335a;
+  color: #231F20;
 }
 
 .nav__link::after {
@@ -69,18 +69,90 @@
   bottom: 4px;
   height: 2px;
   border-radius: 2px;
-  background: #ef9b1e;
+  background: #1A8180;
   transform: scaleX(0);
   transform-origin: center;
   transition: transform 0.18s ease;
 }
 
 .nav__link:hover {
-  color: #1760a5;
+  color: #1A8180;
 }
 
 .nav__link:hover::after {
   transform: scaleX(1);
+}
+
+/* ---- "Our Care" dropdown (pure CSS) ---- */
+.nav__item--has-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav__link--parent {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nav__caret {
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -3px;
+  transition: transform 0.18s ease, margin-top 0.18s ease;
+}
+
+.nav__item--has-menu:hover .nav__caret,
+.nav__item--has-menu:focus-within .nav__caret {
+  transform: rotate(-135deg);
+  margin-top: 2px;
+}
+
+.nav__submenu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, 8px);
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e7ecf2;
+  border-radius: 12px;
+  box-shadow: 0 16px 34px rgba(18, 64, 57, 0.16);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 60;
+}
+
+.nav__item--has-menu:hover .nav__submenu,
+.nav__item--has-menu:focus-within .nav__submenu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.nav__sublink {
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  color: #231F20;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.nav__sublink:hover {
+  background: #e7f1f0;
+  color: #1A8180;
 }
 
 /* ---- Mobile toggle (hamburger) ---- */
@@ -101,7 +173,7 @@
   height: 2px;
   margin: 0 auto;
   border-radius: 2px;
-  background: #1760a5;
+  background: #1A8180;
 }
 
 /* ---- Responsive ---- */
@@ -122,7 +194,7 @@
     padding: 14px 18px 22px;
     background: #ffffff;
     border-bottom: 1px solid #e7ecf2;
-    box-shadow: 0 10px 22px rgba(23, 96, 165, 0.12);
+    box-shadow: 0 10px 22px rgba(26, 129, 128, 0.12);
     transform: translateY(-8px);
     opacity: 0;
     pointer-events: none;
@@ -139,15 +211,43 @@
   .nav__menu .nav__link {
     padding: 14px 16px;
     font-size: 18px;
-    color: #26335a;
+    color: #231F20;
   }
 
   .nav__menu .nav__link:hover {
-    color: #1760a5;
-    background: #eef4fb;
+    color: #1A8180;
+    background: #e7f1f0;
   }
 
   .nav__menu .nav__link::after {
     display: none;
+  }
+
+  /* Dropdown opens out inline inside the mobile menu */
+  .nav__item--has-menu {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .nav__caret {
+    display: none;
+  }
+
+  .nav__submenu {
+    position: static;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+    min-width: 0;
+    padding: 0 0 6px 12px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+
+  .nav__sublink {
+    padding: 12px 16px;
+    font-size: 16px;
   }
 }
