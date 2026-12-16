@@ -1,0 +1,263 @@
+/* ============ Shared styles for the care pages ============ */
+/* Used by Rest Home Care and Hospital Care.                    */
+
+/* ---- Lead intro ---- */
+.care-intro {
+  max-width: 820px;
+  margin: 0 auto 10px;
+  text-align: center;
+}
+
+.care-intro__lead {
+  margin: 0 0 18px;
+  font-size: clamp(18px, 2.1vw, 21px);
+  line-height: 1.7;
+  color: #2f3b45;
+}
+
+.care-intro p {
+  margin: 0 0 16px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #45505a;
+}
+
+.care-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Feature cards ---- */
+.care-features {
+  margin: 56px 0 8px;
+}
+
+.care-features__head {
+  text-align: center;
+  margin: 0 0 30px;
+}
+
+.care-features__eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1A8180;
+}
+
+.care-features__title {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: clamp(24px, 3vw, 32px);
+  color: #124039;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.care-card {
+  background: #ffffff;
+  border: 1px solid #e2ebe9;
+  border-radius: 16px;
+  padding: 28px 26px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.care-card:hover {
+  transform: translateY(-3px);
+  border-color: #cfe3e1;
+  box-shadow: 0 14px 30px rgba(18, 64, 57, 0.1);
+}
+
+.care-card__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 0 16px;
+  border-radius: 12px;
+  background: linear-gradient(140deg, #1b6f64, #124039);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.care-card__title {
+  margin: 0 0 8px;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: 19px;
+  color: #231F20;
+}
+
+.care-card__text {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #51607a;
+}
+
+/* ---- FAQ (pure-HTML details / summary) ---- */
+.care-faq {
+  max-width: 820px;
+  margin: 64px auto 0;
+}
+
+.care-faq__head {
+  text-align: center;
+  margin: 0 0 26px;
+}
+
+.care-faq__eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1A8180;
+}
+
+.care-faq__title {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: clamp(24px, 3vw, 32px);
+  color: #124039;
+}
+
+.care-faq__item {
+  border: 1px solid #e2ebe9;
+  border-radius: 14px;
+  background: #ffffff;
+  margin: 0 0 14px;
+  overflow: hidden;
+}
+
+.care-faq__item[open] {
+  border-color: #cfe3e1;
+  box-shadow: 0 10px 24px rgba(18, 64, 57, 0.08);
+}
+
+.care-faq__q {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 56px 20px 24px;
+  position: relative;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: 17px;
+  color: #231F20;
+}
+
+.care-faq__q::-webkit-details-marker {
+  display: none;
+}
+
+/* Plus / minus indicator drawn in CSS */
+.care-faq__q::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  width: 14px;
+  height: 14px;
+  margin-top: -7px;
+  background-image: linear-gradient(#1A8180, #1A8180),
+    linear-gradient(#1A8180, #1A8180);
+  background-position: center;
+  background-size: 14px 2px, 2px 14px;
+  background-repeat: no-repeat;
+  transition: transform 0.2s ease;
+}
+
+.care-faq__item[open] .care-faq__q::after {
+  transform: rotate(45deg);
+}
+
+.care-faq__q:hover {
+  color: #1A8180;
+}
+
+.care-faq__a {
+  padding: 0 24px 22px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #45505a;
+}
+
+/* ---- CTA panel ---- */
+.care-cta {
+  margin: 64px auto 0;
+  max-width: 920px;
+  text-align: center;
+  padding: 48px 32px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #1b6f64 0%, #124039 55%, #0e302c 100%);
+  color: #ffffff;
+}
+
+.care-cta__title {
+  margin: 0 0 10px;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: clamp(24px, 3vw, 32px);
+}
+
+.care-cta__sub {
+  margin: 0 auto 26px;
+  max-width: 560px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #d4e6e1;
+}
+
+.care-cta__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.care-cta__btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.care-cta__btn--solid {
+  background: #ffffff;
+  color: #124039;
+}
+
+.care-cta__btn--solid:hover {
+  background: #e7f1f0;
+  transform: translateY(-2px);
+}
+
+.care-cta__btn--ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.care-cta__btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-2px);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 680px) {
+  .care-grid {
+    grid-template-columns: 1fr;
+  }
+}

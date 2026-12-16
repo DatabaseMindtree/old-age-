@@ -81,6 +81,18 @@ export default function Page() {
         </div>
       </section>
 
+      {/* ---- Mission statement ---- */}
+      <section className="mission" aria-label="Our mission">
+        <div className="mission__inner">
+          <p className="mission__eyebrow">Our Mission</p>
+          <blockquote className="mission__quote">
+            Our mission is to assist residents respectfully and with dignity; to
+            safely enjoy life, love and laughter in their own way, time and
+            space.
+          </blockquote>
+        </div>
+      </section>
+
       {/* ---- Services cards ---- */}
       <section className="services">
         <div className="services__grid">

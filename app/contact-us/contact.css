@@ -116,7 +116,7 @@
   margin-top: 10px;
   font-size: 14px;
   font-weight: 700;
-  color: #1760a5;
+  color: #1A8180;
   text-decoration: none;
 }
 
@@ -128,8 +128,8 @@
   margin-top: 22px;
   padding: 18px 20px;
   border-radius: 14px;
-  background: #eef4fb;
-  border-left: 4px solid #1760a5;
+  background: #e7f1f0;
+  border-left: 4px solid #1A8180;
 }
 
 .contact__more-label {
@@ -139,7 +139,7 @@
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: #1760a5;
+  color: #1A8180;
 }
 
 .contact__more-text {
@@ -221,8 +221,8 @@
   padding: 13px 20px;
   border: none;
   border-radius: 999px;
-  background: #c77b52;
-  color: #2e3a2a;
+  background: #1A8180;
+  color: #ffffff;
   font-size: 16px;
   font-weight: 700;
   cursor: pointer;
@@ -230,7 +230,7 @@
 }
 
 .contact__submit:hover {
-  background: #d58f66;
+  background: #13605f;
   transform: translateY(-2px);
 }
 
@@ -295,7 +295,7 @@
   padding: 18px 22px;
   font-size: 17px;
   font-weight: 600;
-  color: #2e3a2a;
+  color: #231F20;
   display: flex;
   align-items: center;
   justify-content: space-between;

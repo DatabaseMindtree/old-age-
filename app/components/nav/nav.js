@@ -17,7 +17,20 @@ export default function Nav() {
         <nav className="nav__menu" aria-label="Main navigation">
           <a className="nav__link" href="/">Home</a>
           <a className="nav__link" href="/about-us">About Us</a>
-          <a className="nav__link" href="/moving-in">Moving In</a>
+
+          {/* Our Care — pure-CSS dropdown (hover / focus on desktop) */}
+          <div className="nav__item nav__item--has-menu">
+            <span className="nav__link nav__link--parent">
+              Our Care
+              <span className="nav__caret" aria-hidden="true" />
+            </span>
+            <div className="nav__submenu">
+              <a className="nav__sublink" href="/rest-home-care">Rest Home Care</a>
+              <a className="nav__sublink" href="/hospital-care">Hospital Care</a>
+              <a className="nav__sublink" href="/moving-in">Moving In</a>
+            </div>
+          </div>
+
           <a className="nav__link" href="/contact-us">Get in Touch</a>
         </nav>
 

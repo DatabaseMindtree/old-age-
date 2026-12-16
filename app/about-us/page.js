@@ -98,6 +98,61 @@ export default function Page() {
 
       {/* ---- Gallery ---- */}
       <section className="about-gallery" id="gallery">
+        {/* ---- Video tour (autoplaying, muted) — top of the gallery ---- */}
+        <div className="about-videos">
+          <div className="about-videos__head">
+            <p className="about-videos__eyebrow">Watch</p>
+            <h3 className="about-videos__title">Video tour</h3>
+            <p className="about-videos__sub">
+              A short look around our home, our grounds and everyday life here in
+              Tairua. Tap any clip to turn the sound on.
+            </p>
+          </div>
+          <div className="about-videos__grid">
+            <figure className="about-video">
+              <video
+                className="about-video__media"
+                src="/videos/V1.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="auto"
+              />
+              <figcaption className="about-video__cap">
+                A walk through our home
+              </figcaption>
+            </figure>
+            <figure className="about-video">
+              <video
+                className="about-video__media"
+                src="/videos/V2.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="auto"
+              />
+              <figcaption className="about-video__cap">Around the grounds</figcaption>
+            </figure>
+            <figure className="about-video">
+              <video
+                className="about-video__media"
+                src="/videos/V3.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="auto"
+              />
+              <figcaption className="about-video__cap">Life at Tairua</figcaption>
+            </figure>
+          </div>
+        </div>
+
         <div className="about-gallery__head">
           <p className="about-gallery__eyebrow">Our Home</p>
           <h2 className="about-gallery__title">A glimpse of life in Tairua</h2>
@@ -143,6 +198,38 @@ export default function Page() {
             <img src="/care/care-09.jpeg" alt="Tairua Residential Care and surroundings" loading="lazy" />
             <span className="about-gallery__cap">Home and surroundings</span>
           </a>
+          <a className="about-gallery__item" href="#g10">
+            <img src="/care/care-10.jpeg" alt="Tairua harbour and the hills beyond our care home" loading="lazy" />
+            <span className="about-gallery__cap">Across the harbour</span>
+          </a>
+          <a className="about-gallery__item" href="#g11">
+            <img src="/care/care-11.jpeg" alt="The waterside outlook from Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">Our waterside outlook</span>
+          </a>
+          <a className="about-gallery__item" href="#g12">
+            <img src="/care/care-12.jpeg" alt="Boats on the Tairua estuary near the care home" loading="lazy" />
+            <span className="about-gallery__cap">Boats on the estuary</span>
+          </a>
+          <a className="about-gallery__item" href="#g13">
+            <img src="/care/care-13.jpeg" alt="Gardens and greenery around Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">Gardens around our home</span>
+          </a>
+          <a className="about-gallery__item" href="#g14">
+            <img src="/care/care-14.jpeg" alt="The coastal setting surrounding Tairua Residential Care" loading="lazy" />
+            <span className="about-gallery__cap">Our coastal setting</span>
+          </a>
+          <a className="about-gallery__item" href="#g15">
+            <img src="/care/care-15.jpeg" alt="A quiet corner of the Tairua grounds" loading="lazy" />
+            <span className="about-gallery__cap">A quiet corner</span>
+          </a>
+          <a className="about-gallery__item" href="#g16">
+            <img src="/care/care-16.jpeg" alt="Wide views over Tairua from the care home" loading="lazy" />
+            <span className="about-gallery__cap">Wide Tairua views</span>
+          </a>
+          <a className="about-gallery__item" href="#g17">
+            <img src="/care/care-17.jpeg" alt="The harbour and township of Tairua" loading="lazy" />
+            <span className="about-gallery__cap">Harbour and township</span>
+          </a>
         </div>
 
         {/* Pure-CSS lightbox overlays (no JS) */}
@@ -155,6 +242,14 @@ export default function Page() {
         <a className="about-lightbox" id="g7" href="#gallery"><img src="/care/care-07.jpeg" alt="The Tairua setting" /></a>
         <a className="about-lightbox" id="g8" href="#gallery"><img src="/care/care-08.jpeg" alt="Around Tairua Residential Care" /></a>
         <a className="about-lightbox" id="g9" href="#gallery"><img src="/care/care-09.jpeg" alt="Tairua Residential Care and surroundings" /></a>
+        <a className="about-lightbox" id="g10" href="#gallery"><img src="/care/care-10.jpeg" alt="Tairua harbour and the hills beyond our care home" /></a>
+        <a className="about-lightbox" id="g11" href="#gallery"><img src="/care/care-11.jpeg" alt="The waterside outlook from Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g12" href="#gallery"><img src="/care/care-12.jpeg" alt="Boats on the Tairua estuary near the care home" /></a>
+        <a className="about-lightbox" id="g13" href="#gallery"><img src="/care/care-13.jpeg" alt="Gardens and greenery around Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g14" href="#gallery"><img src="/care/care-14.jpeg" alt="The coastal setting surrounding Tairua Residential Care" /></a>
+        <a className="about-lightbox" id="g15" href="#gallery"><img src="/care/care-15.jpeg" alt="A quiet corner of the Tairua grounds" /></a>
+        <a className="about-lightbox" id="g16" href="#gallery"><img src="/care/care-16.jpeg" alt="Wide views over Tairua from the care home" /></a>
+        <a className="about-lightbox" id="g17" href="#gallery"><img src="/care/care-17.jpeg" alt="The harbour and township of Tairua" /></a>
       </section>
 
       {/* ---- Facilities, access & daily life ---- */}
