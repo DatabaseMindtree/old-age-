@@ -10,6 +10,8 @@
 }
 
 :root {
+  /* Always render light — never follow the device's dark-mode setting */
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
   /* One brand font stack used across the whole site */
@@ -22,13 +24,6 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-brand);
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {

@@ -96,6 +96,32 @@ export default function Page() {
         </div>
       </section>
 
+      {/* ---- Leadership profile card ---- */}
+      <section className="about-profile">
+        <div className="about-profile__head">
+          <p className="about-profile__eyebrow">Leadership</p>
+          <h2 className="about-profile__title">Meet our leadership</h2>
+        </div>
+        <a
+          className="profile-card"
+          href="/jijo-john"
+          aria-label="View Jijo John’s full profile"
+        >
+          <div className="profile-card__media">
+            <span className="profile-card__badge">Profile</span>
+            <img
+              className="profile-card__img"
+              src="/people/JijoCEO.webp"
+              alt="Jijo John, Founder & CEO of Mindtree Nursing Solutions"
+            />
+          </div>
+          <div className="profile-card__body">
+            <h3 className="profile-card__name">Jijo John</h3>
+            <span className="profile-card__btn">View Full Profile →</span>
+          </div>
+        </a>
+      </section>
+
       {/* ---- Gallery ---- */}
       <section className="about-gallery" id="gallery">
         {/* ---- Video tour (autoplaying, muted) — top of the gallery ---- */}
@@ -311,7 +337,11 @@ export default function Page() {
               followed up. I look forward to getting to know the residents, staff
               and wider Tairua community.”
             </blockquote>
-            <figcaption className="about-message__by">— Jijo John</figcaption>
+            <figcaption className="about-message__by">
+              <a className="about-message__by-link" href="/jijo-john">
+                — Jijo John
+              </a>
+            </figcaption>
           </figure>
         </div>
       </section>

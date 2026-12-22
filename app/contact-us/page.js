@@ -24,6 +24,22 @@ export default function Page() {
             Contact us to talk about care needs, current availability or
             arranging a visit.
           </p>
+
+          {/* Facility Manager */}
+          <div className="contact__main">
+            <span className="contact__main-label">Facility Manager</span>
+            <p className="contact__main-name">Alyssia</p>
+            <a className="contact__main-phone" href="tel:+642108152080">
+              +64 210 815 2080
+            </a>
+            <a
+              className="contact__main-email"
+              href="mailto:care@tairuaresidentialcare.co.nz"
+            >
+              care@tairuaresidentialcare.co.nz
+            </a>
+          </div>
+
           <ul className="contact__list">
             <li className="contact__item">
               <span className="contact__icon" aria-hidden="true">📍</span>
