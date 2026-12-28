@@ -28,7 +28,7 @@ export default function Page() {
           {/* Facility Manager */}
           <div className="contact__main">
             <span className="contact__main-label">Facility Manager</span>
-            <p className="contact__main-name">Alyssia</p>
+            <p className="contact__main-name">Alysse</p>
             <a className="contact__main-phone" href="tel:+642108152080">
               +64 210 815 2080
             </a>
