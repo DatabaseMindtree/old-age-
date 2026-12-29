@@ -28,6 +28,10 @@ export default function Footer() {
             <li>7 Tui Terrace, Tairua 3508</li>
             <li><a className="footer__link" href="tel:078648720">07 864 8720</a></li>
             <li>
+              Nurse on duty (24/7):{" "}
+              <a className="footer__link" href="tel:+64211016110">+64 21 101 6110</a>
+            </li>
+            <li>
               <a className="footer__link" href="mailto:care@tairuaresidentialcare.co.nz">
                 care@tairuaresidentialcare.co.nz
               </a>
