@@ -16,6 +16,30 @@ export default function Page() {
         </p>
       </section>
 
+      {/* Nurse on duty — 24/7 phone line */}
+      <section className="nurse" aria-labelledby="nurse-title">
+        <div className="nurse__inner">
+          <div className="nurse__body">
+            <h2 className="nurse__title" id="nurse-title">
+              Nurse on duty — available 24/7
+            </h2>
+            <p className="nurse__text">
+              If you have any concerns about your family member or a resident at
+              Tairua Residential Care, you can call us at any time. Our nurse on
+              duty is available 24 hours a day, 7 days a week, and will be happy
+              to speak with you.
+            </p>
+          </div>
+          <a
+            className="nurse__phone"
+            href="tel:+64211016110"
+            aria-label="Call the nurse on duty: +64 21 101 6110"
+          >
+            <span aria-hidden="true">📞</span> +64 21 101 6110
+          </a>
+        </div>
+      </section>
+
       <div className="page contact__grid">
         {/* Contact details */}
         <div className="contact__info">
